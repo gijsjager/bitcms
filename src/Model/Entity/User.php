@@ -2,7 +2,7 @@
 namespace Bitcms\Model\Entity;
 
 use Cake\ORM\Entity;
-use Cake\Auth\DefaultPasswordHasher;
+use \Authentication\PasswordHasher\DefaultPasswordHasher;
 
 /**
  * User Entity
